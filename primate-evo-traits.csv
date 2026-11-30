@@ -1,0 +1,26 @@
+Species,Major Primate Group,Subgroup / Family,Brain Size (cm3),Avg Weight (kg),Locomotion,Diet,Habitat,Lifespan (years),Lifespan (categorical),Social Groups,Brain to body-mass ratio (%),Height/Body Length (cm),Avg Lifetime Offspring (per female),Infancy (% of lifespan),Infancy (categorical),Group size,"Tool-use complexity (low, med, high)",Home range size (km2),Group size,"Activity (diurnal, nocturnal)","Sexual dimorphism (low, med, high)"
+Capuchin,Haplorrhini,Ceboidea,70,2.5,Arboreal quadrupedal,Omnivore,Tropical forest,25,Long,Multi-male/multi-female,2,45,8,2.3,Short,20,High,2.75,20,Diurnal,Moderate
+Marmoset,Haplorrhini,Ceboidea,8,0.3,Arboreal quadrupedal,Exudativore,Tropical forest,10,Short,Family groups,2.5,21.5,9,3.1,Short,9,Low,0.02,9,Diurnal,Low
+Tamarin,Haplorrhini,Ceboidea,10,0.5,Arboreal quadrupedal,Frugivore,Tropical forest,12,Short,Family groups,2,24,7,3.2,Short,7.5,Low,0.09,7.5,Diurnal,Low
+Owl monkey,Haplorrhini,Ceboidea,17,0.9,Arboreal quadrupedal,Frugivore,Tropical forest,20,Moderate,Pair-bonded,1.75,30,7,3.3,Short,3.5,Low,0.05,3.5,Nocturnal,Low
+Howler monkey,Haplorrhini,Ceboidea,50,8,Arboreal quadrupedal,Folivore,Tropical forest,16.5,Moderate,One-male/multi-female,0.75,57.5,7,5.5,Moderate,13,Low,0.3,13,Diurnal,Moderate
+Macaque,Haplorrhini,Cercopithecinae,100,8,Terrestrial quadrupedal,Omnivore,Multiple,25,Long,Multi-male/multi-female,1.15,55,8,4,Short,30,Moderate,2,30,Diurnal,Moderate
+Mandrill,Haplorrhini,Cercopithecinae,130,20,Terrestrial quadrupedal,Omnivore,Tropical forest,20,Moderate,Multi-male/multi-female,0.65,75,6,5,Moderate,30,Low,12.5,30,Diurnal,High
+Baboon,Haplorrhini,Cercopithecinae,175,25,Terrestrial quadrupedal,Omnivore,Savannah,20,Moderate,Multi-male/multi-female,0.75,85,4.4,5.8,Moderate,85,Moderate,27.5,85,Diurnal,High
+Proboscis monkey,Haplorrhini,Colobinae,100,20,Terrestrial quadrupedal,Folivore,Wetland,20,Moderate,One-male/multi-female,0.65,71,6,7.5,Moderate,20,Low,1.5,20,Diurnal,High
+Gorilla,Haplorrhini,Hominidae,500,150,Knuckle-walking,Folivore,Tropical forest,35,Long,One-male/multi-female,0.4,140,4,10,Long,17.5,Low,17.5,17.5,Diurnal,High
+Chimpanzee,Haplorrhini,Hominidae,400,45,Knuckle-walking,Frugivore,Tropical forest,33,Long,Fission-fusion,0.8,87.5,4,13.6,Long,85,High,90,85,Diurnal,Moderate
+Orangutan,Haplorrhini,Hominidae,400,60,Arboreal climbing,Frugivore,Tropical forest,35,Long,Solitary / semi-solitary,0.6,120,4,21.4,Very long,2,High,7.5,2,Diurnal,High
+Bonobo,Haplorrhini,Hominidae,350,40,Knuckle-walking,Frugivore,Tropical forest,35,Long,Fission-fusion,0.9,80,4,12.9,Long,65,Moderate,40,65,Diurnal,Moderate
+Australopithecus afarensis (Lucy),Haplorrhini,Hominidae,415,45,Bipedal,Omnivore,Savannah,NA,NA,NA,0.65,128,NA,NA,NA,NA,NA,NA,NA,NA,Moderate
+Ardipithecus ramidus,Haplorrhini,Hominidae,300,40,Bipedal,Omnivore,Woodland,NA,NA,NA,0.5,120,NA,NA,NA,NA,NA,NA,NA,NA,Low
+Homo sapiens,Haplorrhini,Homo,1350,70,Bipedal,Omnivore,Multiple,73,Very long,Pair-bonded,2.25,170,2.3,1.4,Very short,NA,High,NA,NA,Diurnal,Moderate
+Homo erectus,Haplorrhini,Homo,980,50,Habitual bipedal,Omnivore,Multiple,NA,NA,Likely cooperative groups,1.25,162.5,NA,NA,NA,NA,High,NA,NA,NA,Moderate
+Homo heidelbergensis,Haplorrhini,Homo,1250,60,Habitual bipedal,Omnivore,Grassland,NA,NA,Likely cooperative groups,1.75,167.5,NA,NA,NA,NA,High,NA,NA,NA,Moderate
+Neanderthals,Haplorrhini,Homo,1415,75,Habitual bipedal,Omnivore,Grassland,NA,NA,Likely cooperative groups,1.75,165,NA,NA,NA,NA,High,NA,NA,NA,Moderate
+Denisovans,Haplorrhini,Homo,1600,85,Bipedal,Omnivore,Multiple,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Gibbon,Haplorrhini,Hylobatidae (lesser apes),100,6.5,Brachiation,Frugivore,Tropical forest,25,Long,Pair-bonded,1.65,55,5,8.3,Moderate,4,Low,1.25,4,Diurnal,Low
+Siamang,Haplorrhini,Hylobatidae (lesser apes),120,12,Brachiation,Frugivore,Tropical forest,25,Long,Pair-bonded,1.1,80,5,10,Long,4,Low,1,4,Diurnal,Low
+Tarsier,Haplorrhini,Tarsiiformes,4,0.1,Vertical clinging and leaping,Insectivore,Tropical forest,13,Short,Solitary / semi-solitary,4,12.5,12,1.9,Very short,1.5,Low,0.02,1.5,Nocturnal,Low
+Lemur,Strepsirrhini,Lemuriformes,25,2,Terrestrial quadrupedal,Omnivore,Dry forest,16,Moderate,Multi-male/multi-female,1,42.5,9,2.5,Short,11.5,Low,0.3,11.5,Diurnal,Low
+Galago,Strepsirrhini,Lorisiformes,3,0.2,Vertical clinging and leaping,Insectivore,Savannah,10,Short,Solitary / semi-solitary,2.5,17,10,2.5,Short,3.5,Low,0.05,3.5,Nocturnal,Low
