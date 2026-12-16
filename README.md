@@ -1,6 +1,6 @@
 # Comparative Trait Analysis: How have Biological Traits Shaped Primate Evolution?
 
-This interactive dashboard is primarily meant for exploratory data visualization of traits specific to primate species. By playing around with different selections for the visualization generation, new trends about primate evolutionary levers are unveiled. for example, we know that brain size is correlated with tool use, and that body size is correlated with diet; what other trends can we see across different species, subgroups, and overarching primate classification groups?
+This interactive dashboard is primarily meant for **exploratory data visualization** of traits specific to primate species. By playing around with different selections for the visualization generation, new trends about primate evolutionary levers are unveiled. for example, we know that brain size is correlated with tool use, and that body size is correlated with diet; what other trends can we see across different species, subgroups, and overarching primate classification groups?
 
 This project uses gradio to integrate the dashboard into a shareable, temporary weblink.
 
