@@ -9,6 +9,7 @@ This project uses gradio to integrate the dashboard into a shareable, temporary 
 ![Example Dashboard](demo-images/brain-weight-primates.png)
 
 
+
 The dashboard also allows you to select your desired chart type and group by values, alongside flexible species filtering.
 
 ![Dropdown Selections](demo-images/primate-dashboard-selections.png)
